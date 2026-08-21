@@ -1,0 +1,25 @@
+# RTX 2050 4 GB — default live configuration
+# Presets: speed | balanced | accuracy | accuracy_plus
+
+preset: balanced
+device: cuda          # cuda | cpu | tensorrt
+prefer_tensorrt: false
+
+camera: 0
+width: 1280
+height: 720
+mirror_preview: true  # display only; detection coordinates stay camera-space
+
+# Person detector is run every N frames; bbox is IoU-smoothed in between.
+det_interval: 4
+
+# Extra RTMDet-nano hand scan (off by default — saves VRAM).
+hand_redetect: false
+
+# Temporal smoother
+filter:
+  body_min_cutoff: 1.0
+  face_min_cutoff: 1.4
+  hand_min_cutoff: 1.15
+  hold_frames: 8
+  max_jump_px: 80

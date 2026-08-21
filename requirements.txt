@@ -1,0 +1,7 @@
+numpy>=1.24
+opencv-python>=4.8
+PySide6>=6.6
+# Windows GPU (RTX 2050, no CUDA toolkit): DirectML uses Game Ready driver, no CUDA toolkit
+onnxruntime-directml; sys_platform == "win32"
+# Linux / CUDA 12+ toolkit machines: CUDA EP
+onnxruntime-gpu>=1.16; sys_platform != "win32"

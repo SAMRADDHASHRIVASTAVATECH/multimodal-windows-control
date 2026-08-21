@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Capability stack">
+<rect width="1200" height="150" fill="#0b0d12"/>
+<rect x="1" y="1" width="1198" height="148" fill="none" stroke="#232a38"/>
+<text x="24" y="22" fill="#2dd4bf" font-family="DejaVu Sans Mono, ui-monospace, monospace" font-size="11">CAPABILITY STACK</text>
+<rect x="24" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="38" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">INPUTS</text>
+<text x="38" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">CV · AUD · REMOTE · PnP</text>
+<path d="M197 79 L207 79" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M203 74 L209 79 L203 84" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<rect x="210" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="224" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">DETECTION</text>
+<text x="224" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">YOLOX · RTMW · RTMPose</text>
+<path d="M383 79 L393 79" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M389 74 L395 79 L389 84" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<rect x="396" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="410" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">SIGNALS</text>
+<text x="410" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">named bus, camera space</text>
+<path d="M569 79 L579 79" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M575 74 L581 79 L575 84" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<rect x="582" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="596" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">LOGIC</text>
+<text x="596" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">graph · timing · state</text>
+<path d="M755 79 L765 79" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M761 74 L767 79 L761 84" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<rect x="768" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="782" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">COMMANDS</text>
+<text x="782" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">visual builder</text>
+<path d="M941 79 L951 79" stroke="#2dd4bf" stroke-width="2"/>
+<path d="M947 74 L953 79 L947 84" fill="none" stroke="#2dd4bf" stroke-width="2"/>
+<rect x="954" y="36" width="170" height="86" rx="10" fill="#161a22" stroke="#2dd4bf" stroke-opacity="0.45"/>
+<text x="968" y="68" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="15" font-weight="700">WINDOWS</text>
+<text x="968" y="92" fill="#8b93a7" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="11">SendInput · UIA · shell</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-label="Technology">
+<rect width="1200" height="72" fill="#0b0d12"/>
+<text x="24" y="22" fill="#8b93a7" font-family="DejaVu Sans Mono, ui-monospace, monospace" font-size="11">STACK</text>
+<rect x="24" y="32" width="106" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="34" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">Python 3.9+</text>
+<rect x="140" y="32" width="122" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="150" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">Windows 10/11</text>
+<rect x="272" y="32" width="114" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="282" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">ONNX Runtime</text>
+<rect x="396" y="32" width="82" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="406" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">DirectML</text>
+<rect x="488" y="32" width="130" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="498" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">RTMW / RTMPose</text>
+<rect x="628" y="32" width="74" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="638" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">YOLOX-s</text>
+<rect x="712" y="32" width="74" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="722" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">PySide6</text>
+<rect x="796" y="32" width="90" height="26" rx="4" fill="#161a22" stroke="#232a38"/>
+<text x="806" y="50" fill="#e8eaed" font-family="DejaVu Sans, Segoe UI, sans-serif" font-size="12">SendInput</text>
+</svg>
